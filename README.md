@@ -3,13 +3,13 @@ A computational protein design pipeline integrating *Boltz-2*, *LigandMPNN*, and
 \
 **The pipeline can be adapted to other protein–ligand systems by modifying the input parameters.**  
   
-## Setup  
-Before running the pipeline, ensure that the following files are located in your home directory to create a compatible micromamba environment:  
+## Environment setup  
+Before running the pipeline, ensure that the following files are located in your home directory:  
 - `env_pFAST.sh`  
 - `environment.yml`  
 - `env_pFAST_patching.sh`  
   
-From your home directory, run:  
+To create a compatible micromamba environment, run the following commands from your home directory:  
 ```bash
 source env_pFAST.sh
 bash env_pFAST_patching.sh
