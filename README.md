@@ -3,7 +3,7 @@ A computational protein design pipeline integrating *Boltz-2*, *LigandMPNN*, and
 \
 **The pipeline can be adapted to other protein–ligand systems by modifying the input parameters.**  
 <p align="left">
-  <img src="https://github.com/ejgorecka/competitive-binding-hallucinator-for-pFAST/blob/main/animation.gif" width="400" alt="Animation">
+  <img src="https://github.com/ejgorecka/competitive-binding-hallucinator-for-pFAST/blob/main/pfast_animation.gif" width="400" alt="Animation">
 </p>
 
 ## Environment setup  
