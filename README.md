@@ -2,8 +2,8 @@
 A computational protein design pipeline integrating *Boltz-2*, *LigandMPNN*, and *US-align* to redesign the *pFAST* fluorescent reporter tag into a small-molecule biosensor for DNP detection. \
 \
 **The pipeline can be adapted to other protein–ligand systems by modifying the input parameters.**  
-<p align="center">
-  <img src="https://github.com/ejgorecka/competitive-binding-hallucinator-for-pFAST/blob/main/animation.gif" width="800" alt="Animation">
+<p align="left">
+  <img src="https://github.com/ejgorecka/competitive-binding-hallucinator-for-pFAST/blob/main/animation.gif" width="400" alt="Animation">
 </p>
 
 ## Environment setup  
