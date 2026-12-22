@@ -9,7 +9,7 @@ Before running the pipeline, ensure that the following files are located in your
 - `environment.yml`  
 - `env_pFAST_patching.sh`  
   
-To create a compatible micromamba environment, run the following commands from your home directory:  
+To create a compatible micromamba environment, run:  
 ```bash
 source env_pFAST.sh
 bash env_pFAST_patching.sh
