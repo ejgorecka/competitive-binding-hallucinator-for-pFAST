@@ -1,4 +1,4 @@
-#!/bin/bash  # run this script with the source command
+#!/bin/bash
 
 eval "$(micromamba shell hook --shell bash)"
 
