@@ -1,6 +1,7 @@
 While the competitive-binding-hallucinator-for-pFAST is an original idea, I would like to acknowledge and thank Lukas Daniel Pedersen
 from the James Murray Research Group at Imperial College London for sharing his script for hallucinating chemically induced dimerization, 
-which guided me in structuring my code. In particular, the Design object structure and cycle loop in pipeline.py are adapted from Lukas's CID_hallucinator.py.
+which guided me in structuring my code. In particular, the Design object structure and cycle loop in pipeline.py are adapted from Lukas's
+CID_hallucinator.py.
 
 In addition, the computational resources and courses supporting the development of this repository were funded by Projekt Grant, 
 a Polish grant initiative by Pracuj.pl aimed at supporting professional development.
