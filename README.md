@@ -12,10 +12,19 @@ A computational protein design pipeline integrating *Boltz-2*, *LigandMPNN*, and
 Before running the pipeline, ensure that the following files are located in your home directory:  
 - `env_pFAST.sh`  
 - `environment.yml`  
-- `env_pFAST_patching.sh`  
+- `env_pFAST_patching.sh`
+- `pipeline.py`
   
 To create and activate a compatible micromamba environment, run:  
 ```bash
 source env_pFAST.sh
 bash env_pFAST_patching.sh
+```
+## Run the hallucinator
+To use targets other than *pFAST*, *HMBR* and *DNP*, modify the *""" Biochemical inputs """* section (lines 46-48) of `pipeline.py`.\
+You can also change the output directory (line 13) and adjust the computational parameters (lines 19-20).
+
+When ready, run:
+```bash
+python pipeline.py
 ```
