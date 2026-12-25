@@ -9,7 +9,7 @@ A computational protein design pipeline integrating *Boltz-2*, *LigandMPNN*, and
 </p> 
 
 ## Environment setup  
-Before running the pipeline, ensure that the following files are located in your home directory:  
+Before running the pipeline, **ensure that a GPU is available** and that the following files are located in your home directory:  
 - `env_pFAST.sh`  
 - `environment.yml`  
 - `env_pFAST_patching.sh`
