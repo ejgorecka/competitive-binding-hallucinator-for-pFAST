@@ -22,7 +22,7 @@ bash env_pFAST_patching.sh
 ```
 ## Run the hallucinator
 To use targets other than *pFAST*, *HMBR* and *DNP*, modify the *""" Biochemical inputs """* section (lines 46-48) of `pipeline.py`.\
-You can also change the output directory (line 13) and adjust the computational parameters (lines 19-20).
+You can also change the output directory (line 13) or adjust the computational parameters (lines 19-20).
 
 When ready, run:
 ```bash
