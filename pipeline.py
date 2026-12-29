@@ -297,9 +297,12 @@ def rank(seq_proposals, working_design, scores):
 # The competitive binding hallucinator!
 def main(outdir=OUT_DIR, cycles=CYCLES, proposals=PROPOSALS, scores=SCORES, input_sequence=START_SEQUENCE, lig_1=LIG_1,
     lig_2=LIG_2,):
-    """The hallucinator combines LigandMPNN, Boltz-2, US-align and scoring and ranking functions
-    to redesign the input_sequence (by default, the pFAST tag) with the aim of improving 
-    the predicted affinity for both ligands while preserving the original protein fold"""
+    """Redesigns the input protein sequence (by default, the pFAST tag) using 
+    LigandMPNN, Boltz-2, US-align, and custom scoring and ranking functions.
+
+    The hallucinator aims to improve the predicted affinity for both
+    ligands, prioritizing the inhibitor (lig_2) over the fluorogen (lig_1),
+    while preserving the original protein fold"""
 
     # Some of the Design class attributes are assigned
     Design.outdir = outdir
